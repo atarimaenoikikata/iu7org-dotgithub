@@ -64,6 +64,9 @@ ETA ответа: 5 рабочих дней.
 - [**IU7_sem2_py**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_sem2_py) `fork` `pai0id` - Лабы по Python ИУ7 2023
 - [**Python_1_course_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Python_1_course_BMSTU) `fork` `Lesa-yps` - Материалы по Python 1 курса МГТУ
 
+### 🐍 Python часть 2 (2 семестр)
+- [**python-part-2-2025**](https://github.com/bmstu-software-engineering/python-part-2-2025) `Питон2` - Лабы по питону
+
 ### 🖥️ Проектно-технологическая практика (ПТП)
 - [**IU7-Linux**](https://github.com/bmstu-software-engineering/fork-Danilado-IU7-Linux) `PTP` `ПТП` - Работы по курсу ПТП (знакомство с Linux)
 - [**IU7_Linux_pract_1sem**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_Linux_pract_1sem) `fork` `pai0id` - ПТП ИУ7 2022
@@ -97,9 +100,6 @@ ETA ответа: 5 рабочих дней.
 
 ### 🧰 Электроника (3 семестр)
 - [**Electronics_3_sem_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Electronics_3_sem_BMSTU) `fork` `Lesa-yps` - Электроника 3 семестр МГТУ
-
-### 🐍 Python часть 2 (4 семестр)
-- [**python-part-2-2025**](https://github.com/bmstu-software-engineering/python-part-2-2025) `Питон2` - Лабы по питону
 
 ### 📊 Вычислительные алгоритмы (ВычАлги) - 4 семестр
 - [**ca-2025-problems**](https://github.com/bmstu-software-engineering/ca-2025-problems) `CA` `вопросы` - Вопросы по вычалгам
