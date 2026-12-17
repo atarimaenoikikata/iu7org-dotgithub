@@ -150,24 +150,6 @@ ETA ответа: 5 рабочих дней.
 - [**Object-Oriented_Programming_4_sem_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Object-Oriented_Programming_4_sem_BMSTU) `fork` `Lesa-yps` - Объектно-ориентированное программирование 4 семестр МГТУ
 - [**BMSTU-OOP-lections**](https://github.com/bmstu-software-engineering/fork-AskaryanKarine-BMSTU-OOP-lections) `fork` `AskaryanKarine` `ООП` `Лекции` - Лекции по ООП
 
-### 🎯 Объектно-ориентированное программирование (ООП) - 4 семестр
-- [**OOP-2025**](https://github.com/bmstu-software-engineering/OOP-2025) - Лабы по ООП ❤️
-- [**OOP-2025-problems**](https://github.com/bmstu-software-engineering/OOP-2025-problems) `ООП` `problems` - Различные ошибки, которые можно допустить при выполнении лабораторных по ООП
-- [**BMSTU_OOP_INFO**](https://github.com/bmstu-software-engineering/fork-AleksandrKozyrnovD-BMSTU_OOP_INFO) `fork` `AleksandrKozyrnovD` - Задания ООП 2024
-- [**BMSTU_OOP**](https://github.com/bmstu-software-engineering/fork-HanSoloCh-BMSTU_OOP) `ООП` - Лабораторные работы по курсу "Объектно-ориентированное программирование"
-- [**IU7-OOP**](https://github.com/bmstu-software-engineering/fork-Danilado-IU7-OOP) `OOP` `ООП` - Работы по курсу ООП кафедры ИУ7
-- [**IU7-4_semester_OOP**](https://github.com/bmstu-software-engineering/fork-mtKepochka-IU7-4_semester_OOP) - Лабораторные работы по ООП 4 семестра ИУ7
-- [**IU7_sem4_oop**](https://github.com/bmstu-software-engineering/fork-pai0id-IU7_sem4_oop) `fork` `pai0id` - Лабы по ООП ИУ7 2024
-- [**bmstu-iu7-4sem-OOP**](https://github.com/bmstu-software-engineering/fork-Mansurow-bmstu-iu7-4sem-OOP) - ⛔ Объектно-ориентированное программирование (4 семестр)
-- [**BMSTU-OOP-CPP**](https://github.com/bmstu-software-engineering/fork-Inspirate789-BMSTU-OOP-CPP) `fork` `Inspirate789` - 🔮 Лабораторные работы по курсу "Объектно-ориентированное программирование"
-- [**bmstu-oop-cpp**](https://github.com/bmstu-software-engineering/fork-mRrvz-bmstu-oop-cpp) `fork` `mRrvz` - ☠️ Объектно-ориентированное программирование (ООП). МГТУ им. Баумана
-- [**oop-bmstu-iu7**](https://github.com/bmstu-software-engineering/fork-amunra2-oop-bmstu-iu7) `fork` - 🦫 Лабораторные работы по ООП в МГТУ им Н.Э. Баумана
-- [**bmstu_OOP**](https://github.com/bmstu-software-engineering/fork-Winterpuma-bmstu_OOP) `fork` `Winterpuma` - МГТУ, ИУ7-4, Объектно Ориентированное Программирование (2019)
-- [**bmstu-oop**](https://github.com/bmstu-software-engineering/fork-MyMiDiII-bmstu-oop) `fork` `MyMiDiII` - 🇨➕➕ Объектно-ориентированное программирование
-- [**iu7_oop_2027**](https://github.com/bmstu-software-engineering/fork-Nna2291-iu7_oop_2027) `fork` `Nna2291` `ООП` - ГДЗ по ООП
-- [**Object-Oriented_Programming_4_sem_BMSTU**](https://github.com/bmstu-software-engineering/fork-Lesa-yps-Object-Oriented_Programming_4_sem_BMSTU) `fork` `Lesa-yps` - Объектно-ориентированное программирование 4 семестр МГТУ
-- [**BMSTU-OOP-lections**](https://github.com/bmstu-software-engineering/fork-AskaryanKarine-BMSTU-OOP-lections) `fork` `AskaryanKarine` `ООП` `Лекции` - Лекции по ООП
-
 ### ⚙️ Машинно-зависимые языки программирования (МЗЯП) - 4 семестр
 - [**mdpl-problems**](https://github.com/bmstu-software-engineering/mdpl-problems) `мзяп` - Материалы и вопросы к лабам
 - [**IU7-ASM**](https://github.com/bmstu-software-engineering/fork-Danilado-IU7-ASM) `ASM` - Работы по курсу МЗЯП ВАРИАНТ 7
