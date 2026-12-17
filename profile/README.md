@@ -17,6 +17,7 @@ ETA ответа: 5 рабочих дней.
 - [2 курс](#2-курс)
 - [3 курс](#3-курс)
 - [4 курс](#4-курс)
+- [Магистратура](#магистратура)
 - [Проекты и инструменты](#проекты-и-инструменты)
 
 ## Мотивация
@@ -313,6 +314,7 @@ ETA ответа: 5 рабочих дней.
 ### ⚙️ Практика (6 семестр)
 - [**bmstu-6sem-prac**](https://github.com/bmstu-software-engineering/fork-KatySupr-bmstu-6sem-prac) `fork` `KatySupr` - Практика 6 семестр МГТУ
 
+## 4 курс
 ### 🛡️ Защита информации (7 семестр)
 - [**bmstu_security**](https://github.com/bmstu-software-engineering/fork-Winterpuma-bmstu_security) `fork` `Winterpuma` - МГТУ, ИУ7-7, Защита Информации (2020)
 - [**bmstu-is**](https://github.com/bmstu-software-engineering/fork-MyMiDiII-bmstu-is) `fork` `MyMiDiII` - 🛡 Защита информации
@@ -394,7 +396,7 @@ ETA ответа: 5 рабочих дней.
 ### 🧠 Нейронные сети (8 семестр)
 - [**bmstu_neural-networks**](https://github.com/bmstu-software-engineering/fork-Winterpuma-bmstu_neural-networks) `fork` `Winterpuma` - МГТУ, ИУ7-8, Нейронные Сети (2021)
 
-## 4 курс
+## Магистратура...
 
 ### 🔄 Конструирование компиляторов (10 семестр)
 - [**bmstu-cc-oberon-python-compiler**](https://github.com/bmstu-software-engineering/fork-AndreevAA-bmstu-cc-oberon-python-compiler) `fork` `AndreevAA` - Конструирование компиляторов для Oberon-Python
